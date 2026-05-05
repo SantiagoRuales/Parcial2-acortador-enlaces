@@ -1,0 +1,42 @@
+[
+  {
+    "shortCode": "aB3xY9",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/800px-YouTube_full-color_icon_%282017%29.svg.png",
+    "description": "Canal oficial de YouTube con videos de tutoriales de programacion en Java y Spring Boot",
+    "click_count": 12,
+    "created_at": "2026-05-01T10:00:00",
+    "last_accessed_at": "2026-05-04T18:30:00"
+  },
+  {
+    "shortCode": "cD7wZ2",
+    "image_url": "https://spring.io/img/spring-logo-9146a4d3298760c2e7e49595184e1975.svg",
+    "description": "Repositorio oficial de Spring Boot en GitHub con ejemplos y documentacion completa del framework",
+    "click_count": 8,
+    "created_at": "2026-05-01T11:30:00",
+    "last_accessed_at": "2026-05-04T15:10:00"
+  },
+  {
+    "shortCode": "eF5vK8",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hexagonal_Architecture.svg",
+    "description": "Documentacion oficial de arquitectura hexagonal puertos y adaptadores por Alistair Cockburn",
+    "click_count": 5,
+    "created_at": "2026-05-02T09:15:00",
+    "last_accessed_at": "2026-05-03T22:45:00"
+  },
+  {
+    "shortCode": "gH1uM4",
+    "image_url": "https://www.mongodb.com/assets/images/global/leaf.png",
+    "description": "Pagina oficial de MongoDB con tutoriales y guias para desarrolladores de bases de datos NoSQL",
+    "click_count": 19,
+    "created_at": "2026-05-02T14:45:00",
+    "last_accessed_at": "2026-05-04T20:05:00"
+  },
+  {
+    "shortCode": "iJ9tN6",
+    "image_url": "https://redis.io/wp-content/uploads/2024/04/Logotype.svg",
+    "description": "Introduccion a Redis cache con Spring Boot guia paso a paso para implementar caching en Java",
+    "click_count": 3,
+    "created_at": "2026-05-03T16:00:00",
+    "last_accessed_at": "2026-05-04T09:20:00"
+  }
+]
